@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Transparency: A Must Discipline</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #d8ecff;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+    }
+
+    /* Top navigation bar */
+    .topnav {
+        display: flex;
+        gap: 20px;
+        padding: 10px 20px;
+        background-color: royalblue;
+    }
+
+    .topnav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 8px 12px;
+        border-radius: 6px;
+        cursor: pointer;
+        user-select: none;
+    }
+
+    .topnav a:hover {
+        background-color: #6393f3;
+    }
+
+    /* Middle area */
+    .slide-container {
+        flex: 1;
+        background-color: #d8ecff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .slide-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    /* Bottom frame */
+    .bottom-rect {
+        height: 3cm;
+        background-color: #85c1ff;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- TOP NAVIGATION -->
+<div class="topnav">
+    <a href="javascript:showSlide('transparency')">Transparency</a>
+    <a href="javascript:showSlide('background')">Background</a>
+    <a href="javascript:showSlide('objective')">Objective</a>
+    <a href="javascript:showSlide('statistics')">Statistics</a>
+    <a href="javascript:showSlide('disadvantage')">Disadvantage</a>
+    <a href="javascript:showSlide('benefit')">Benefit</a>
+    <a href="javascript:showSlide('pasig')">Pasig</a>
+    <a href="javascript:showSlide('reminder')">Reminder</a>
+</div>
+
+<!-- MIDDLE CONTENT -->
+<div class="slide-container">
+    <img id="slideImage" src="transparency.jpg" alt="Slide">
+</div>
+
+<!-- BOTTOM FRAME -->
+<div class="bottom-rect"></div>
+
+<script>
+function showSlide(slideId) {
+    const slides = {
+        transparency: "transparency.jpg",
+        background: "background.jpg",
+        objective: "objective.jpg",
+        statistics: "statistics.jpg",
+        disadvantage: "disadvantage.jpg",
+        benefit: "benefit.jpg",
+        pasig: "pasig.jpg",
+        reminder: "reminder.jpg"
+    };
+    document.getElementById("slideImage").src = slides[slideId];
+}
+</script>
+
+</body>
+</html>
